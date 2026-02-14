@@ -1,0 +1,13 @@
+
+`
+java:S1192
+"JDefine a constant instead of duplicating this literal "Before - " 4 times.(ùéÍş
+y
+java:S1192
+"cDefine a constant instead of duplicating this literal "
+After moving zeroes to the end - " 4 times.(ùéÍş
+@	java:S106
+"+Replace this use of System.out by a logger.(ùéÍş
+@	java:S106"+Replace this use of System.out by a logger.(èùû
+@	java:S106"+Replace this use of System.out by a logger.(İİ¸
+?	java:S106"+Replace this use of System.out by a logger.(ß˜Œ(

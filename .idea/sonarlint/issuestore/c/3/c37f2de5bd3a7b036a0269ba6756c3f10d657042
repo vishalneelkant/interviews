@@ -1,0 +1,4 @@
+
+E	java:S106"+Replace this use of System.out by a logger.(Æ»¿Áûÿÿÿÿ
+N
+java:S1128"8Remove this unused import 'java.util.function.Function'.(»³Íž

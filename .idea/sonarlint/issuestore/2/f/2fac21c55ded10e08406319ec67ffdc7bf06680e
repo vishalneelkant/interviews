@@ -1,0 +1,8 @@
+
+@	java:S106'"+Replace this use of System.out by a logger.(äâåŞ
+E	java:S106("+Replace this use of System.out by a logger.(ìø¡ıÿÿÿÿÿ
+@	java:S106)"+Replace this use of System.out by a logger.(Âù­…
+J
+java:S1128"4Remove this unused import 'java.util.regex.Matcher'.(ëÅ›ã
+O
+java:S1128"4Remove this unused import 'java.util.regex.Pattern'.(Ã•…Äúÿÿÿÿ

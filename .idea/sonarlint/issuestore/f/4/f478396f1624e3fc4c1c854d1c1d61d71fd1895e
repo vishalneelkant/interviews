@@ -1,0 +1,13 @@
+
+^
+java:S4973"<Strings and Boxed types should be compared using "equals()".(«ç¤Âÿÿÿÿÿ8ı—Çü½3
+B
+java:S2129" Remove this "String" constructor(à²Äéüÿÿÿÿ8‚˜Çü½3
+L	java:S106"+Replace this use of System.out by a logger.(ŸÖ³úùÿÿÿÿ8ƒ˜Çü½3
+L	java:S106"+Replace this use of System.out by a logger.(«ç¤Âÿÿÿÿÿ8ƒ˜Çü½3
+L	java:S106"+Replace this use of System.out by a logger.(†Á¸ÿÿÿÿÿ8ƒ˜Çü½3
+L	java:S106"+Replace this use of System.out by a logger.(¼Ú–áûÿÿÿÿ8ƒ˜Çü½3
+L	java:S106"+Replace this use of System.out by a logger.(ƒìš½úÿÿÿÿ8„˜Çü½3
+L	java:S106"+Replace this use of System.out by a logger.(ªÓ¼áşÿÿÿÿ8…˜Çü½3
+L	java:S106-"+Replace this use of System.out by a logger.(Œ™Òøÿÿÿÿ8Ÿ‘Ìü½3
+L	java:S1066"+Replace this use of System.out by a logger.(®ıáëûÿÿÿÿ8ñÀÎü½3
