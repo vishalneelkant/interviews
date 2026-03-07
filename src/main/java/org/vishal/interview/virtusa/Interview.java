@@ -16,7 +16,7 @@ public class Interview {
         }
 
         for(int j = 0; j< numbers.length; j++) {
-            System.out.println(numbers[j]);
+            System.out.print(numbers[j]);
         }
     }
 }
